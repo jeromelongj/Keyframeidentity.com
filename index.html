@@ -371,8 +371,6 @@
   margin-bottom: 42px;
 }
 
-
-Step 3 — Give the headin
     .about { background: #0a1a2e; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
     .about-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 60px; align-items: center; }
     .about-panel { padding: 30px; border-radius: 18px; background: linear-gradient(145deg,#102b4b,#0b1e35); border: 1px solid var(--line); }
@@ -380,7 +378,11 @@ Step 3 — Give the headin
     .about-panel p { color: var(--muted); margin: 0; }
     .project { display: flex; align-items: center; justify-content: space-between; gap: 28px; padding: 30px; border: 1px solid var(--line); border-radius: 16px; background: var(--navy-2); }
     .project p { color: var(--muted); max-width: 650px; margin-bottom: 0; }
-    .contact { text-align: center; background: radial-gradient(ellipse at 50% 100%,rgba(27,111,210,.18),transparent 55%); }
+   .contact {
+  text-align: center;
+  padding: 120px 0;
+  background: radial-gradient(ellipse at 50% 100%,rgba(27,111,210,.18),transparent 55%);
+}
     .contact p { color: var(--muted); max-width: 600px; margin: 0 auto 26px; }
     footer { border-top: 1px solid var(--line); padding: 28px 0; color: #8ea3bc; font-size: .83rem; }
     .footer-row { display: flex; justify-content: space-between; gap: 18px; flex-wrap: wrap; }
@@ -484,20 +486,23 @@ Step 3 — Give the headin
 
   <section id="services">
   <div class="wrap">
-    <div class="section-head">
-   <div class="section-head">
+<div class="section-head">
   <div class="eyebrow">What we do</div>
   <h2>Identity and access management, made practical.</h2>
   <p class="lead">Practical identity and access management solutions that help organizations manage user accounts, strengthen access security, and build consistent identity processes.</p>
 </div>
+</div>
     </div>
-    <div class="cards">
+     <div class="cards">
       <article class="card"><div class="icon">◎</div><h3>Identity &amp; Access Management</h3><p>User and group administration, access controls, role-based access, and identity management across Microsoft environments.</p></article>
       <article class="card"><div class="icon">▣</div><h3>Microsoft Entra ID</h3><p>Entra ID configuration, identity administration, Microsoft 365 integration, and hybrid identity support.</p></article>
       <article class="card"><div class="icon">↗</div><h3>Identity Lifecycle</h3><p>Structured employee onboarding, department changes, access updates, and offboarding workflows.</p></article>
       <article class="card"><div class="icon">⌁</div><h3>Directory Services</h3><p>Active Directory user and group management, permissions reviews, and hybrid identity administration.</p></article>
       <article class="card"><div class="icon">✉</div><h3>MFA &amp; Access Security</h3><p>Multi-factor authentication administration, access policies, and stronger authentication practices.</p></article>
       <article class="card"><div class="icon">⌘</div><h3>Identity Governance</h3><p>Access reviews, permission cleanup, and identity controls that support security and compliance objectives.</p></article>
+    </div>
+  </div>
+</section>
     </div>
   </div>
 </section>
