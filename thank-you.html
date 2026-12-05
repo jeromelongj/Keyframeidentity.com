@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thank You | Keyframe Identity</title>
+  <style>
+    :root {
+      --navy: #0b1424;
+      --navy-2: #111f35;
+      --blue: #3b82f6;
+      --text: #f1f5f9;
+      --muted: #a7b4c7;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background: var(--navy);
+      color: var(--text);
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+
+    main {
+      max-width: 600px;
+      padding: 48px 32px;
+      background: var(--navy-2);
+      border: 1px solid #263852;
+      border-radius: 18px;
+    }
+
+    .check {
+      width: 64px;
+      height: 64px;
+      margin: 0 auto 24px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: #173c68;
+      color: #93c5fd;
+      font-size: 32px;
+    }
+
+    h1 { margin-bottom: 16px; }
+
+    p {
+      color: var(--muted);
+      line-height: 1.7;
+    }
+
+    a {
+      display: inline-block;
+      margin-top: 24px;
+      padding: 13px 24px;
+      border-radius: 8px;
+      background: var(--blue);
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    a:hover { background: #2563eb; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="check">✓</div>
+    <h1>Thank You for Reaching Out</h1>
+    <p>
+      Your message has been successfully submitted to Keyframe Identity.
+      We appreciate your interest and will be in touch as soon as possible.
+    </p>
+    <a href="/">Return to Keyframe Identity</a>
+  </main>
+</body>
+</html>
