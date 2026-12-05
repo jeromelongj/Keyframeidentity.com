@@ -724,10 +724,34 @@
           placeholder="you@company.com" required>
       </div>
 
-      <div class="form-group">
+       <div class="form-group">
         <label for="company">Company Name</label>
         <input type="text" id="company" name="company"
           placeholder="Your organization">
+      </div>
+
+      <div class="form-group">
+        <label for="institution">Institution Type</label>
+        <select id="institution" name="institution">
+          <option value="">Select institution type</option>
+          <option value="Community Bank">Community Bank</option>
+          <option value="Credit Union">Credit Union</option>
+          <option value="Other Financial Institution">Other Financial Institution</option>
+          <option value="Other">Other</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="employee-count">Approximate Employee Count</label>
+        <select id="employee-count" name="employee_count">
+          <option value="">Select employee count</option>
+          <option value="Under 50">Under 50</option>
+          <option value="50-100">50–100</option>
+          <option value="101-250">101–250</option>
+          <option value="251-500">251–500</option>
+          <option value="501-1000">501–1,000</option>
+          <option value="Over 1000">Over 1,000</option>
+        </select>
       </div>
       <div class="form-group">
         <label for="service">Service Interested In *</label>
@@ -790,6 +814,6 @@
     });
   </script>
   <script src="https://unpkg.com/@formspree/ajax@1" defer></script>
-
+  <script src="https://www.google.com/recaptcha/api.js" async defer></script>
 </body>
 </html>
