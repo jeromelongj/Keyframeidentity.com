@@ -473,6 +473,23 @@
     }
   </style>
 </head>
+  <script>
+  window.formspree =
+    window.formspree ||
+    function () {
+      (formspree.q = formspree.q || []).push(arguments);
+    };
+
+  formspree('initForm', {
+    formElement: '#contact-form',
+    formId: 'xrpkznaq',
+    onSuccess: function () {
+      window.location.href = '/thank-you.html';
+    }
+  });
+</script>
+
+<script src="https://unpkg.com/@formspree/ajax@1" defer></script>
 <body>
 <header>
   <div class="wrap nav">
@@ -620,11 +637,11 @@
       or Microsoft 365 needs. We'll be happy to discuss how we can help.
     </p>
 
-    <form
-      class="contact-form"
-      action="https://formspree.io/f/xrpkznaq"
-      method="POST"
-    >
+<form
+  class="contact-form"
+  action="https://formspree.io/f/xrpkznaq"
+  method="POST"
+>
       <input type="hidden" name="_subject"
         value="New Keyframe Identity Website Inquiry">
       <input type="hidden" name="_next"
