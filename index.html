@@ -610,15 +610,90 @@
     </div>
   </section>
 
-  <section class="contact" id="contact">
-    <div class="wrap">
-      <div class="eyebrow">Start a conversation</div>
-      <h2>Let's make access simpler and more secure.</h2>
-      <p>Have an identity management, Microsoft Entra ID, MFA, or access governance need? Get in touch to discuss how Keyframe Identity can help.</p>
-     <a class="button" href="mailto:hello@keyframeidentity.com">Contact Keyframe Identity
-</a>
-    </div>
-  </section>
+ 
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="eyebrow">Start a conversation</div>
+    <h2>Let's make access simpler and more secure.</h2>
+    <p>
+      Tell us about your organization's identity, access management,
+      or Microsoft 365 needs. We'll be happy to discuss how we can help.
+    </p>
+
+    <form
+      class="contact-form"
+      action="https://formspree.io/f/xrpkznaq"
+      method="POST"
+    >
+      <input type="hidden" name="_subject"
+        value="New Keyframe Identity Website Inquiry">
+
+      <!-- Spam protection -->
+      <input type="text" name="_gotcha"
+        style="display:none" tabindex="-1" autocomplete="off">
+
+      <div class="form-group">
+        <label for="name">Full Name *</label>
+        <input type="text" id="name" name="name"
+          placeholder="Your name" required>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Business Email *</label>
+        <input type="email" id="email" name="email"
+          placeholder="you@company.com" required>
+      </div>
+
+      <div class="form-group">
+        <label for="company">Company Name</label>
+        <input type="text" id="company" name="company"
+          placeholder="Your organization">
+      </div>
+
+      <div class="form-group">
+        <label for="service">Service Interested In *</label>
+        <select id="service" name="service" required>
+          <option value="">Select a service</option>
+          <option value="IAM Implementation and Support">
+            Identity & Access Management
+          </option>
+          <option value="MFA Modernization">
+            MFA Modernization
+          </option>
+          <option value="Identity Lifecycle Management">
+            Joiner / Mover / Leaver Management
+          </option>
+          <option value="Access Reviews and Governance">
+            Access Reviews & Identity Governance
+          </option>
+          <option value="Microsoft 365 and Google Workspace">
+            Microsoft 365 / Google Workspace
+          </option>
+          <option value="Other">
+            Other / General Inquiry
+          </option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="message">How Can We Help? *</label>
+        <textarea id="message" name="message"
+          placeholder="Tell us a little about your project or needs..."
+          required></textarea>
+      </div>
+
+      <button type="submit" class="button">
+        Send Message
+      </button>
+
+      <p class="form-note">
+        Please do not submit passwords, sensitive personal information,
+        or confidential security details through this form.
+      </p>
+    </form>
+  </div>
+</section>
+
 </main>
 
 <footer>
