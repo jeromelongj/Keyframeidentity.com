@@ -703,5 +703,24 @@
     <span>Identity · Access · Security</span>
   </div>
 </footer>
+
+  <!-- Formspree AJAX: redirect to the Keyframe Identity thank-you page on success -->
+  <script>
+    window.formspree =
+      window.formspree ||
+      function () {
+        (formspree.q = formspree.q || []).push(arguments);
+      };
+
+    formspree('initForm', {
+      formElement: '#contact-form',
+      formId: 'xrpkznaq',
+      onSuccess: function () {
+        window.location.assign('/thank-you.html');
+      }
+    });
+  </script>
+  <script src="https://unpkg.com/@formspree/ajax@1" defer></script>
+
 </body>
 </html>
